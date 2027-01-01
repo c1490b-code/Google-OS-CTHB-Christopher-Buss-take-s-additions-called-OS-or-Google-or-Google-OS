@@ -16,6 +16,8 @@ The starter provides:
 3. Install the generated APK on an Android device (Android 8.0/API 26 or newer).
 4. Press Home and select **OpenHome** as the default Home app. To switch back, choose another Home app in Android Settings.
 
+Every push to `main` that changes the Android app or build files also runs the Android APK workflow. Download `openhome-android-debug-apk` from that workflow run's **Artifacts** section to get an installable debug APK. This debug build is for testing and is not a Play Store release.
+
 The launcher is not a privileged system app. The assistant button opens the assistant configured by Android; it does not ship a proprietary AI model or promise that an assistant is installed.
 
 ## Scope and compatibility
